@@ -1,0 +1,15 @@
+# Bruce Highway A1 tropical plain creek bridge
+
+Standalone made-world corridor (`corridor-bruce-highway-north-a1`), one directory, one highway segment.
+
+A wide public tropical highway across pale verges, with a white creek-bridge deck, twin piers, and flood-gauge bands. Crops are not baked.
+
+Public Bruce Highway A1 north of the tropic. The creek itself is not a mesh in this folder.
+
+Authored geometric interpretation of a public route, not a survey model and not a street address. Basal contact on y = 0.0 m, +Y up, +Z forward. Manufactured carriageway, shoulders, swales, batters, bridge decks, and sign furniture only. Planting and stocking sockets are `poiesis:hasPlantingSocket` and `poiesis:hasStockingSocket` references to `https://ecopunk.org/entity/taxa/corymbia-maculata`; this folder does not bake organisms or natural terrain.
+
+Articulated rig: beacon head yaw, flood-gauge slider, and hinged variable-message panel. Morph `WetBitumenRainSheen` tracks rain on the seal. Triggers: waypoint entry, rest-bay pullover, dusk wildlife advisory, and epoch roadworks.
+
+Custodianship stays with natural persons and public stewards under human rights, human dignity, human agency, moral rights, and the Permissive Commons. REQ-CIVICS-001 keeps government civic readings distinct from people-led civics. License: CC-BY-NC-ND-4.0.
+
+Copyright (c) 2026 Timothy Charles Holborn.
