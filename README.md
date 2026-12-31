@@ -6,7 +6,7 @@ A wide public tropical highway across pale verges, with a white creek-bridge dec
 
 Public Bruce Highway A1 north of the tropic. The creek itself is not a mesh in this folder.
 
-Authored geometric interpretation of a public route, not a survey model and not a street address. Basal contact on y = 0.0 m, +Y up, +Z forward. Manufactured carriageway, shoulders, swales, batters, bridge decks, and sign furniture only. Planting and stocking sockets are `poiesis:hasPlantingSocket` and `poiesis:hasStockingSocket` references to `https://ecopunk.org/entity/taxa/corymbia-maculata`; this folder does not bake organisms or natural terrain.
+Authored geometric interpretation of a public route, not a survey model and not a street address. Basal contact on y = 0.0 m, +Y up, +Z forward. Manufactured carriageway, shoulders, swales, batters, bridge decks, and sign furniture only. Planting and stocking sockets are `poiesis:hasPlantingSocket` and `poiesis:hasStockingSocket` references to `https://ns.civics.au/ecopunk/entity/taxa/corymbia-maculata`; this folder does not bake organisms or natural terrain.
 
 Articulated rig: beacon head yaw, flood-gauge slider, and hinged variable-message panel. Morph `WetBitumenRainSheen` tracks rain on the seal. Triggers: waypoint entry, rest-bay pullover, dusk wildlife advisory, and epoch roadworks.
 

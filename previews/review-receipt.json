@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 37312,
-    "path": "\\\\?\\C:\\github\\poiesis\\corridor-bruce-highway-north-a1\\dist\\corridor-bruce-highway-north-a1.10d",
+    "path": "\\/?/<workspace>/poiesis/corridor-bruce-highway-north-a1/dist/corridor-bruce-highway-north-a1.10d",
     "sha256": "e983bdbdfa0fda9dfd44490a48af41e3d468980218a70fd4ed3100927886a961"
   },
   "textures": {
